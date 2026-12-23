@@ -1,3 +1,5 @@
-salles = [
-    {"nom": "Salle 101", "capacite": 30}
-]
+salles = {
+    "Salle A": {
+        "capacite": 30
+    }
+}
